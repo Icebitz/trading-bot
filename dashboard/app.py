@@ -7,6 +7,8 @@ import pandas as pd
 from flask import Flask, render_template, jsonify
 from datetime import datetime, timedelta
 
+import utils.transport
+import utils.session
 # Add parent directory to path
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
